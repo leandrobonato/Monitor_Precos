@@ -1,0 +1,7 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.0
+python-telegram-bot>=21.0
+twilio>=9.0.0
+schedule>=1.2.1
+python-dotenv>=1.0.1

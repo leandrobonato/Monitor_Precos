@@ -1,0 +1,16 @@
+[
+  {
+    "id": "notebook-dell-g15",
+    "name": "Notebook Dell G15",
+    "url": "https://www.exemplo-loja.com.br/produto/notebook-dell-g15",
+    "selector": "span.price-value",
+    "target_price": 4500.00
+  },
+  {
+    "id": "smartphone-galaxy-s24",
+    "name": "Smartphone Samsung Galaxy S24",
+    "url": "https://www.exemplo-loja.com.br/produto/galaxy-s24",
+    "selector": "div.product-price > span",
+    "target_price": 3200.00
+  }
+]
